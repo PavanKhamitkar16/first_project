@@ -18,6 +18,7 @@ public class ListIteratorExample {
 fddefer
 efer
 fddefer
+fddeferd
 
         // Forward iteration
         ListIterator<String> iterator = fruits.listIterator();
