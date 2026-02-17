@@ -8,8 +8,7 @@ public class ListIteratorExample {
         fruits.add("Apple");
         fruits.add("Banana");
         fruits.add("Cherry");
-        fruits.add("Dadsdte");
-
+        frudwsdsdasdswdf
         //jdfjnd;lsdld
         fruitsf
         gf
