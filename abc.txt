@@ -13,9 +13,11 @@ public class ListIteratorExample {
         //jdfjnd;lsdld
         fruitsf
         gf
-        fg
+        fggit 
         fdg
-        
+fddefer
+efer
+fddefer
 
         // Forward iteration
         ListIterator<String> iterator = fruits.listIterator();
