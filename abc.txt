@@ -18,6 +18,9 @@ public class ListIteratorExample {
 fddefer
 efer
 fddefer
+
+
+vfdgre
 fddeferd
 
         // Forward iteration
