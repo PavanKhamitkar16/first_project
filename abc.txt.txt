@@ -10,6 +10,13 @@ public class ListIteratorExample {
         fruits.add("Cherry");
         fruits.add("Date");
 
+        //jdfjnd;lsdld
+        fruitsf
+        gf
+        fg
+        fdg
+        
+
         // Forward iteration
         ListIterator<String> iterator = fruits.listIterator();
         while (iterator.hasNext()) {
