@@ -16,12 +16,13 @@ public class ListIteratorExample {
         fggit 
         fdg
 fddefer
-efer
 fddefer
 
 
 vfdgre
 fddeferd
+
+sdfdfer
 
         // Forward iteration
         ListIterator<String> iterator = fruits.listIterator();
