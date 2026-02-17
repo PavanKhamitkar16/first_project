@@ -16,7 +16,6 @@ public class ListIteratorExample {
         fggit 
         fdg
 fddefer
-efer
 fddefer
 fddeferd
 
